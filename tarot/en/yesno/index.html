@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-route="yesno">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170b1a">
+  <meta name="description" content="One card for one question, with a short reading.">
+  <meta name="author" content="Akhber Jun">
+  <title>Yes or No | Love Tarot</title>
+  <link rel="stylesheet" href="/tarot/styles.css">
+  <link rel="manifest" href="/tarot/en/manifest.webmanifest">
+  <link rel="icon" href="/tarot/assets/app-icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/tarot/assets/app-icon-192.png">
+  <link rel="stylesheet" href="/tarot/suite.css">
+  <link rel="stylesheet" href="/tarot/magic-theme.css">
+  <link rel="stylesheet" href="/tarot/collection-motion.css">
+  <link rel="stylesheet" href="/tarot/illustrations.css">
+  <link rel="stylesheet" href="/tarot/mobile-menu.css">
+  <link rel="stylesheet" href="/tarot/compact-suite.css">
+  <link rel="stylesheet" href="/tarot/experience-ux.css">
+  <script type="module" src="/tarot/en/suite.mjs"></script>
+</head>
+<body class="suite-body">
+  <header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/tarot/en/" aria-label="Love Tarot home">
+      <span class="brand-emblem" aria-hidden="true"><span>♡</span></span><span>Love Tarot</span>
+    </a>
+    <div class="header-actions">
+      <nav class="top-nav" id="site-nav" aria-label="Main menu"><a href="/tarot/en/#explore" data-open-catalog>All readings</a><a href="/tarot/en/sky/">Tonight’s Sky</a><a href="/tarot/en/guide/">Guide</a><a href="/tarot/en/account/">My readings</a></nav>
+      <div class="header-tools">
+        <details class="language-menu">
+    <summary class="header-control language-trigger" aria-label="Site language">
+      <span class="language-globe" aria-hidden="true"></span>
+      <span data-language-code="fa" aria-hidden="true">FA</span><span data-language-code="ru" aria-hidden="true">RU</span><span data-language-code="hy" aria-hidden="true">HY</span><span data-language-code="en" aria-hidden="true">EN</span>
+    </summary>
+    <div class="language-options">
+      <a data-keep-language data-language-option="fa" href="/tarot/yesno/" hreflang="fa" lang="fa" dir="rtl">فارسی</a><a data-keep-language data-language-option="ru" href="/tarot/ru/yesno/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a data-keep-language data-language-option="hy" href="/tarot/hy/yesno/" hreflang="hy" lang="hy" dir="ltr">Հայերեն</a><a data-keep-language data-language-option="en" href="/tarot/en/yesno/" hreflang="en" lang="en" dir="ltr">English</a>
+    </div>
+  </details>
+        <button type="button" class="motion-toggle header-control" aria-label="Motion effects" aria-pressed="true" data-motion-toggle hidden><span aria-hidden="true">✧</span></button>
+        <button type="button" class="mobile-menu-toggle header-control" data-mobile-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" hidden><span class="mobile-menu-icon" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+<dialog class="catalog-dialog" id="site-catalog" aria-labelledby="site-catalog-title">
+  <div class="catalog-surface">
+    <header class="catalog-heading">
+      <h2 id="site-catalog-title">Readings and guides</h2>
+      <form method="dialog"><button class="header-control catalog-close" aria-label="Close menu" value="close">×</button></form>
+    </header>
+    <select class="catalog-category" aria-label="Reading categories">
+      <option value="0">Tarot</option><option value="1">Readings and quizzes</option><option value="2">Learn and customize</option>
+    </select>
+    <div class="catalog-grid" data-catalog-group="0">
+      <a href="/tarot/en/yesno/"><span aria-hidden="true">◇</span><strong>Yes or No</strong></a><a href="/tarot/en/kabir/"><span aria-hidden="true">☾</span><strong>Major Arcana</strong></a><a href="/tarot/en/universal/"><span aria-hidden="true">✶</span><strong>Universe Spread</strong></a><a href="/tarot/en/saghir/"><span aria-hidden="true">♧</span><strong>16-Card Spread</strong></a><a href="/tarot/en/advanced/"><span aria-hidden="true">✦</span><strong>Advanced readings</strong></a>
+    </div><div class="catalog-grid" data-catalog-group="1" hidden>
+      <a href="/tarot/en/hafez/"><span aria-hidden="true">❀</span><strong>Hafez Reading</strong></a><a href="/tarot/en/daily/"><span aria-hidden="true">☉</span><strong>Daily Reading</strong></a><a href="/tarot/en/coffee/"><span aria-hidden="true">♨</span><strong>Virtual Coffee Cup</strong></a><a href="/tarot/en/quran/"><span aria-hidden="true">◇</span><strong>Quran Reflection</strong></a><a href="/tarot/en/colors/"><span aria-hidden="true">◈</span><strong>Color Choice Game</strong></a><a href="/tarot/en/astrology/"><span aria-hidden="true">☆</span><strong>Birth Month Reflection</strong></a><a href="/tarot/en/year/"><span aria-hidden="true">☼</span><strong>Yearly Practice</strong></a>
+    </div><div class="catalog-grid" data-catalog-group="2" hidden>
+      <a href="/tarot/en/sky/"><span aria-hidden="true">☾</span><strong>Tonight’s Sky</strong></a><a href="/tarot/en/guide/"><span aria-hidden="true">▤</span><strong>Tarot Guide</strong></a><a href="/tarot/en/cards/"><span aria-hidden="true">♢</span><strong>78-Card Library</strong></a><a href="/tarot/en/news/"><span aria-hidden="true">✧</span><strong>Articles</strong></a><a href="/tarot/en/history/"><span aria-hidden="true">◷</span><strong>History</strong></a><a href="/tarot/en/faq/"><span aria-hidden="true">?</span><strong>FAQ</strong></a><a href="/tarot/en/themes/"><span aria-hidden="true">◑</span><strong>Site Theme</strong></a><a href="/tarot/en/app/"><span aria-hidden="true">▯</span><strong>Mobile App</strong></a><a href="/tarot/en/account/"><span aria-hidden="true">♡</span><strong>My Reading History</strong></a><a href="/tarot/en/feedback/"><span aria-hidden="true">✎</span><strong>Notes and Feedback</strong></a><a href="/tarot/en/roadmap/"><span aria-hidden="true">⌘</span><strong>Roadmap</strong></a><a href="/tarot/en/about/"><span aria-hidden="true">✦</span><strong>About Love Tarot</strong></a>
+    </div>
+  </div>
+</dialog>
+  <main class="shell suite-main" id="main">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/tarot/en/">Love Tarot</a><span aria-hidden="true">/</span><a href="/tarot/en/#explore">Tarot</a></nav>
+    <header class="page-intro magic-page-intro illustrated-page-intro">
+      <img class="page-illustration" width="1050" height="591" src="/tarot/assets/collection-tarot.webp" loading="eager" decoding="async" alt="">
+      <canvas class="magic-sky" aria-hidden="true"></canvas>
+      <span class="page-icon" aria-hidden="true">◇</span>
+      <h1>Yes or No</h1>
+      <p>One card for one question, with a short reading.</p>
+    </header>
+    <div class="tool-root" id="tool-root"><p class="suite-loading" hidden role="status">Loading this section…</p><noscript><p>Turn on JavaScript to use this section.</p></noscript></div>
+    <nav class="related-nav" aria-label="Related sections"><a href="/tarot/en/kabir/">Major Arcana</a><a href="/tarot/en/universal/">Universe Spread</a><a href="/tarot/en/saghir/">16-Card Spread</a><a href="/tarot/en/advanced/">Advanced readings</a></nav>
+  </main>
+  <footer class="site-footer" id="about">
+  <div class="shell footer-inner expanded-footer">
+    <div class="footer-brand"><span aria-hidden="true">♡</span> Love Tarot</div>
+    <nav aria-label="Site links">
+      <a href="/tarot/en/about/">About</a><a href="/tarot/en/faq/">FAQ</a><a href="/tarot/en/app/">Mobile App</a><a href="/tarot/en/roadmap/">Roadmap</a>
+    </nav>
+    <p>Readings are for reflection and entertainment.</p>
+    <p class="footer-credit">© Akhber Jun · <a href="https://akhberjun.com" rel="noopener">akhberjun.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

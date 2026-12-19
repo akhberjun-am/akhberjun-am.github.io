@@ -1,0 +1,27 @@
+{
+  "id": "/tarot/ru/",
+  "name": "Таро любви",
+  "short_name": "Таро любви",
+  "description": "Таро любви, Хафиз и традиционные гадания.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "/tarot/ru/",
+  "scope": "/tarot/ru/",
+  "display": "standalone",
+  "background_color": "#170b1a",
+  "theme_color": "#170b1a",
+  "icons": [
+    {
+      "src": "/tarot/assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tarot/assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

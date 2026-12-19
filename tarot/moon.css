@@ -1,0 +1,200 @@
+[data-route="sky"] .moon-panel {
+  display: grid;
+  gap: .65rem;
+  inline-size: min(100%, 48rem);
+  justify-self: center;
+}
+
+[data-route="sky"] .moon-fields,
+[data-route="sky"] .moon-events {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .5rem;
+}
+
+[data-route="sky"] .moon-fields {
+  align-items: end;
+}
+
+[data-route="sky"] .moon-field {
+  display: grid;
+  gap: .22rem;
+  min-inline-size: 0;
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.45;
+}
+
+[data-route="sky"] .moon-field :is(select, input) {
+  width: 100%;
+  min-inline-size: 0;
+  min-block-size: 2.75rem;
+  padding-inline: .48rem;
+}
+
+[data-route="sky"] input[type="date"] {
+  direction: ltr;
+  text-align: start;
+}
+
+[data-route="sky"] .moon-report {
+  display: grid;
+  gap: .5rem;
+}
+
+[data-route="sky"] .moon-feature {
+  display: grid;
+  grid-template-columns: clamp(4.8rem, 21vw, 8rem) minmax(0, 1fr);
+  gap: clamp(.5rem, 3vw, 1.1rem);
+  align-items: center;
+  min-inline-size: 0;
+  padding: clamp(.58rem, 2.35vw, 1rem);
+  color: #fdf1dc;
+  border: 1px solid #927c985c;
+  border-radius: .85rem;
+  background: radial-gradient(ellipse at center, #4e355780, transparent 78%), linear-gradient(115deg, #22152c, #151429 82%);
+}
+
+[data-route="sky"] .moon-disc {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  filter: drop-shadow(0 0 .7rem #d8b4e14d);
+}
+
+[data-route="sky"] .moon-feature h2 {
+  margin: 0;
+  font-size: clamp(1.1rem, 4.25vw, 1.95rem);
+  line-height: 1.35;
+}
+
+[data-route="sky"] .moon-panel .moon-kicker,
+[data-route="sky"] .moon-panel .moon-illumination {
+  margin: 0;
+  color: #f1ceac;
+  font-size: .85rem;
+  line-height: 1.4;
+}
+
+[data-route="sky"] .moon-events {
+  margin: 0;
+}
+
+[data-route="sky"] .moon-event {
+  display: grid;
+  align-content: start;
+  gap: .18rem;
+  min-inline-size: 0;
+  padding: .45rem .62rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--suite-inset);
+}
+
+[data-route="sky"] .moon-event dt {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+[data-route="sky"] .moon-event dd {
+  margin: 0;
+  color: var(--ink);
+  font-size: .93rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+[data-route="sky"] .moon-event time {
+  color: var(--ink);
+  font-size: 1.25rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-route="sky"] .moon-panel :is(.moon-local, .moon-feedback) {
+  margin: 0;
+  font-size: .85rem;
+  line-height: 1.4;
+}
+
+[data-route="sky"] .moon-local {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .18rem .65rem;
+}
+
+[data-route="sky"] .moon-feedback:empty {
+  display: none;
+}
+
+[data-route="sky"] .moon-method {
+  border-block-start: 1px solid var(--line);
+}
+
+[data-route="sky"] .moon-method summary {
+  min-block-size: 2.75rem;
+  padding-block: .5rem;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: .92rem;
+  font-weight: 650;
+}
+
+[data-route="sky"] .moon-panel .moon-method p {
+  margin: 0 0 .6rem;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+[data-route="sky"] .moon-method ul {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+  color: var(--ink);
+  font-size: .9rem;
+}
+
+[data-route="sky"] .moon-method a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+@media (max-width: 40rem), (max-height: 33rem) and (orientation: landscape) {
+  [data-route="sky"] .suite-main .breadcrumb {
+    display: none;
+  }
+
+  [data-route="sky"] .suite-main .magic-page-intro {
+    margin-block-start: 0;
+  }
+}
+
+@media (max-height: 33rem) and (min-width: 32rem) and (orientation: landscape) {
+  [data-route="sky"] .suite-main .magic-page-intro {
+    grid-template-areas: "icon title";
+    padding-block: .4rem;
+  }
+
+  [data-route="sky"] .suite-main .magic-page-intro > p {
+    display: none;
+  }
+
+  [data-route="sky"] .moon-report {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  [data-route="sky"] .moon-feature {
+    grid-template-columns: clamp(3.75rem, 12vw, 5.4rem) minmax(0, 1fr);
+  }
+
+  [data-route="sky"] .moon-local {
+    grid-column: 1 / -1;
+  }
+}

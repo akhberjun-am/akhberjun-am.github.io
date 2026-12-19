@@ -1,0 +1,27 @@
+{
+  "id": "/tarot/hy/",
+  "name": "Սիրո Տարո",
+  "short_name": "Սիրո Տարո",
+  "description": "Սիրո Տարո, Հաֆեզի պոեզիա և ավանդական ընթերցումներ։",
+  "lang": "hy",
+  "dir": "ltr",
+  "start_url": "/tarot/hy/",
+  "scope": "/tarot/hy/",
+  "display": "standalone",
+  "background_color": "#170b1a",
+  "theme_color": "#170b1a",
+  "icons": [
+    {
+      "src": "/tarot/assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tarot/assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

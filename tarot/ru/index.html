@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170b1a">
+  <meta name="author" content="Akhber Jun">
+  <meta name="description" content="Таро любви, старшие арканы, Хафиз и гадание на кофе. Выбери карту, прочитай толкование и изучи значения всех 78 карт.">
+  <title>Таро любви | Любовные расклады</title>
+  <link rel="stylesheet" href="/tarot/styles.css">
+  <link rel="preload" as="image" href="/tarot/assets/cinematic-sky.webp">
+  <link rel="manifest" href="/tarot/ru/manifest.webmanifest">
+  <link rel="icon" href="/tarot/assets/app-icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/tarot/assets/app-icon-192.png">
+  <link rel="stylesheet" href="/tarot/suite.css">
+  <link rel="stylesheet" href="/tarot/magic-theme.css">
+  <link rel="stylesheet" href="/tarot/collection-motion.css">
+  <link rel="stylesheet" href="/tarot/illustrations.css">
+  <link rel="stylesheet" href="/tarot/mobile-menu.css">
+  <link rel="stylesheet" href="/tarot/compact-suite.css">
+  <link rel="stylesheet" href="/tarot/card-magic.css">
+  <link rel="stylesheet" href="/tarot/experience-ux.css">
+  <script defer src="/tarot/ru/app.js"></script>
+  <script type="module" src="/tarot/ru/home.mjs"></script>
+</head>
+<body class="home-body">
+  <header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/tarot/ru/" aria-label="Таро любви, главная страница">
+      <span class="brand-emblem" aria-hidden="true"><span>♡</span></span><span>Таро любви</span>
+    </a>
+    <div class="header-actions">
+      <nav class="top-nav" id="site-nav" aria-label="Главное меню"><a href="/tarot/ru/#explore" data-open-catalog>Все расклады</a><a href="/tarot/ru/sky/">Ночное небо</a><a href="/tarot/ru/guide/">Руководство</a><a href="/tarot/ru/account/">Мои расклады</a></nav>
+      <div class="header-tools">
+        <details class="language-menu">
+    <summary class="header-control language-trigger" aria-label="Язык сайта">
+      <span class="language-globe" aria-hidden="true"></span>
+      <span data-language-code="fa" aria-hidden="true">FA</span><span data-language-code="ru" aria-hidden="true">RU</span><span data-language-code="hy" aria-hidden="true">HY</span><span data-language-code="en" aria-hidden="true">EN</span>
+    </summary>
+    <div class="language-options">
+      <a data-keep-language data-language-option="fa" href="/tarot/" hreflang="fa" lang="fa" dir="rtl">فارسی</a><a data-keep-language data-language-option="ru" href="/tarot/ru/" hreflang="ru" lang="ru" dir="ltr">Русский</a><a data-keep-language data-language-option="hy" href="/tarot/hy/" hreflang="hy" lang="hy" dir="ltr">Հայերեն</a><a data-keep-language data-language-option="en" href="/tarot/en/" hreflang="en" lang="en" dir="ltr">English</a>
+    </div>
+  </details>
+        <button type="button" class="motion-toggle header-control" aria-label="Анимация" aria-pressed="true" data-motion-toggle hidden><span aria-hidden="true">✧</span></button>
+        <button type="button" class="mobile-menu-toggle header-control" data-mobile-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Открыть меню" hidden><span class="mobile-menu-icon" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+<dialog class="catalog-dialog" id="site-catalog" aria-labelledby="site-catalog-title">
+  <div class="catalog-surface">
+    <header class="catalog-heading">
+      <h2 id="site-catalog-title">Расклады и руководство</h2>
+      <form method="dialog"><button class="header-control catalog-close" aria-label="Закрыть каталог" value="close">×</button></form>
+    </header>
+    <select class="catalog-category" aria-label="Категория раскладов">
+      <option value="0">Таро</option><option value="1">Гадания и тесты</option><option value="2">Чтение и настройки</option>
+    </select>
+    <div class="catalog-grid" data-catalog-group="0">
+      <a href="/tarot/ru/yesno/"><span aria-hidden="true">◇</span><strong>Да или нет</strong></a><a href="/tarot/ru/kabir/"><span aria-hidden="true">☾</span><strong>Старшие арканы</strong></a><a href="/tarot/ru/universal/"><span aria-hidden="true">✶</span><strong>Таро Вселенной</strong></a><a href="/tarot/ru/saghir/"><span aria-hidden="true">♧</span><strong>Расклад на 16 карт</strong></a><a href="/tarot/ru/advanced/"><span aria-hidden="true">✦</span><strong>Расширенные расклады</strong></a>
+    </div><div class="catalog-grid" data-catalog-group="1" hidden>
+      <a href="/tarot/ru/hafez/"><span aria-hidden="true">❀</span><strong>Гадание по Хафизу</strong></a><a href="/tarot/ru/daily/"><span aria-hidden="true">☉</span><strong>Карта дня</strong></a><a href="/tarot/ru/coffee/"><span aria-hidden="true">♨</span><strong>Виртуальная чашка кофе</strong></a><a href="/tarot/ru/quran/"><span aria-hidden="true">◇</span><strong>Размышление над Кораном</strong></a><a href="/tarot/ru/colors/"><span aria-hidden="true">◈</span><strong>Игра с выбором цветов</strong></a><a href="/tarot/ru/astrology/"><span aria-hidden="true">☆</span><strong>Тема месяца рождения</strong></a><a href="/tarot/ru/year/"><span aria-hidden="true">☼</span><strong>Ежегодная практика</strong></a>
+    </div><div class="catalog-grid" data-catalog-group="2" hidden>
+      <a href="/tarot/ru/sky/"><span aria-hidden="true">☾</span><strong>Ночное небо</strong></a><a href="/tarot/ru/guide/"><span aria-hidden="true">▤</span><strong>Руководство по таро</strong></a><a href="/tarot/ru/cards/"><span aria-hidden="true">♢</span><strong>Библиотека 78 карт</strong></a><a href="/tarot/ru/news/"><span aria-hidden="true">✧</span><strong>Статьи</strong></a><a href="/tarot/ru/history/"><span aria-hidden="true">◷</span><strong>История таро</strong></a><a href="/tarot/ru/faq/"><span aria-hidden="true">?</span><strong>Частые вопросы</strong></a><a href="/tarot/ru/themes/"><span aria-hidden="true">◑</span><strong>Оформление</strong></a><a href="/tarot/ru/app/"><span aria-hidden="true">▯</span><strong>Мобильная версия</strong></a><a href="/tarot/ru/account/"><span aria-hidden="true">♡</span><strong>Мои расклады</strong></a><a href="/tarot/ru/feedback/"><span aria-hidden="true">✎</span><strong>Отзывы и заметки</strong></a><a href="/tarot/ru/roadmap/"><span aria-hidden="true">⌘</span><strong>План развития</strong></a><a href="/tarot/ru/about/"><span aria-hidden="true">✦</span><strong>О сайте</strong></a>
+    </div>
+  </div>
+</dialog>
+
+  <main class="experience magic-hero" id="main">
+    <canvas class="magic-sky" aria-hidden="true"></canvas>
+    <div class="magic-aurora" aria-hidden="true"></div>
+    <div class="shell content magic-content">
+      <div class="intro">
+        <div class="celestial-label"><span>Расклад на любовь</span></div>
+        <h1>Таро любви</h1>
+        <p>Подумай о близком человеке. Выбери карту и прочитай толкование.</p>
+        <noscript><p class="noscript-note">Чтобы выбрать карту, включи JavaScript в браузере.</p></noscript>
+      </div>
+
+      <section class="reading-stage" aria-label="Расклад таро">
+        <div class="ritual-orbit" aria-hidden="true">
+          <span class="orbit-ring orbit-ring--outer"><i></i><i></i></span>
+          <span class="orbit-ring orbit-ring--inner"><i></i><i></i></span>
+          <span class="orbit-cross"></span>
+        </div>
+        <div id="picker" hidden>
+          <h2 id="choose-title" class="picker-title" tabindex="-1">Выбери карту</h2>
+          <fieldset class="modes">
+            <legend class="sr-only">Тип расклада</legend>
+            <label><input type="radio" name="mode" value="gettingToKnow" checked><span>Знакомство</span></label>
+            <label><input type="radio" name="mode" value="relationship"><span>Отношения</span></label>
+          </fieldset>
+
+          <div class="deck fan-deck" role="group" aria-label="Колода из 21 карты">
+            <button class="tarot-card card-moon" type="button"
+                data-card="0" style="--deck-index: 0" tabindex="0"
+                aria-label="Карта 1 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="1" style="--deck-index: 1" tabindex="-1"
+                aria-label="Карта 2 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="2" style="--deck-index: 2" tabindex="-1"
+                aria-label="Карта 3 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="3" style="--deck-index: 3" tabindex="-1"
+                aria-label="Карта 4 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="4" style="--deck-index: 4" tabindex="-1"
+                aria-label="Карта 5 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="5" style="--deck-index: 5" tabindex="-1"
+                aria-label="Карта 6 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="6" style="--deck-index: 6" tabindex="-1"
+                aria-label="Карта 7 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="7" style="--deck-index: 7" tabindex="-1"
+                aria-label="Карта 8 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="8" style="--deck-index: 8" tabindex="-1"
+                aria-label="Карта 9 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="9" style="--deck-index: 9" tabindex="-1"
+                aria-label="Карта 10 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="10" style="--deck-index: 10" tabindex="-1"
+                aria-label="Карта 11 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="11" style="--deck-index: 11" tabindex="-1"
+                aria-label="Карта 12 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="12" style="--deck-index: 12" tabindex="-1"
+                aria-label="Карта 13 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="13" style="--deck-index: 13" tabindex="-1"
+                aria-label="Карта 14 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="14" style="--deck-index: 14" tabindex="-1"
+                aria-label="Карта 15 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="15" style="--deck-index: 15" tabindex="-1"
+                aria-label="Карта 16 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="16" style="--deck-index: 16" tabindex="-1"
+                aria-label="Карта 17 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="17" style="--deck-index: 17" tabindex="-1"
+                aria-label="Карта 18 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-moon" type="button"
+                data-card="18" style="--deck-index: 18" tabindex="-1"
+                aria-label="Карта 19 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-moon.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>☾</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-heart" type="button"
+                data-card="19" style="--deck-index: 19" tabindex="-1"
+                aria-label="Карта 20 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-heart.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>♡</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+            <button class="tarot-card card-star" type="button"
+                data-card="20" style="--deck-index: 20" tabindex="-1"
+                aria-label="Карта 21 из 21">
+              <span class="card-side card-side--back" aria-hidden="true">
+                <img class="card-artwork" src="/tarot/assets/tarot-star.webp" width="480" height="720" alt="" decoding="async">
+                <span class="card-frame"></span>
+                <span class="card-diamond ornament-top"></span>
+                <span class="card-diamond ornament-bottom"></span>
+                <span class="card-spark spark-start">✦</span>
+                <span class="card-spark spark-end">✦</span>
+                <span class="card-medallion"><span>✶</span></span>
+              </span>
+              <span class="card-side card-side--face" aria-hidden="true"><span class="card-face-mark"></span></span>
+            </button>
+          </div>
+
+          <div class="deck-controls" role="group" aria-label="Просмотр карт">
+            <output id="deck-position" class="deck-position" aria-live="polite">21 карта</output>
+            <button class="deck-step" id="previous-card" type="button" aria-label="Предыдущая карта">Назад</button>
+            <button class="deck-draw" id="choose-active-card" type="button" aria-disabled="true">Вытянуть карту</button>
+            <button class="deck-step" id="next-card" type="button" aria-label="Следующая карта">Дальше</button>
+          </div>
+
+          <button class="shuffle-button" type="button" id="shuffle">
+            <span aria-hidden="true">⤨</span>
+            Перемешать
+          </button>
+        </div>
+
+        <article class="result" id="result" hidden aria-labelledby="result-title">
+          <div class="result-icon" id="result-icon" aria-hidden="true"></div>
+          <p class="result-label" id="result-mode"></p>
+          <h2 id="result-title" tabindex="-1"></h2>
+          <p class="result-text" id="result-text"></p>
+          <p class="reading-context">На этой карте готовая подсказка для размышления об отношениях. Чтобы понять чувства другого человека, поговори с ним и обрати внимание на его поступки.</p>
+          <div class="result-actions">
+            <button type="button" id="again" class="action-primary">Новый расклад</button>
+            <button type="button" id="copy" class="action-secondary">Копировать результат</button>
+          </div>
+        </article>
+        <p class="sr-only" role="status" id="status"></p>
+      </section>
+      <nav class="intro-actions" aria-label="Расклады и руководство">
+        <a class="magic-action" href="/tarot/ru/advanced/?mode=love"><span aria-hidden="true">✦</span> Таро любви · 5 карт</a>
+        <a class="magic-text-action" data-open-catalog href="#explore">Другие расклады</a>
+      </nav>
+    </div>
+  </main>
+
+  <section class="directory" id="explore" aria-labelledby="directory-title">
+    <div class="shell">
+      <div class="directory-heading"><h2 id="directory-title">Расклады и руководство</h2></div>
+      <section class="section-group">
+        <header class="collection-cover">
+          <img class="collection-photo" width="1050" height="591" src="/tarot/assets/collection-tarot.webp" loading="lazy" decoding="async" alt="">
+          <div class="collection-caption"><h3>Таро</h3><p>От одного вопроса до расклада на несколько карт.</p></div>
+        </header>
+        <div class="directory-grid"><a class="directory-item" href="/tarot/ru/yesno/">
+    <span class="directory-icon" aria-hidden="true">◇</span>
+    <span><strong>Да или нет</strong><span>Одна карта и краткий ответ на один вопрос.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/kabir/">
+    <span class="directory-icon" aria-hidden="true">☾</span>
+    <span><strong>Старшие арканы</strong><span>Четыре из 22 старших арканов помогут взглянуть на ситуацию.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/universal/">
+    <span class="directory-icon" aria-hidden="true">✶</span>
+    <span><strong>Таро Вселенной</strong><span>Шесть карт о чувствах, желаниях, страхах и возможном пути.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/saghir/">
+    <span class="directory-icon" aria-hidden="true">♧</span>
+    <span><strong>Расклад на 16 карт</strong><span>Шестнадцать карт из полной колоды из 78 карт.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/advanced/">
+    <span class="directory-icon" aria-hidden="true">✦</span>
+    <span><strong>Расширенные расклады</strong><span>Любовь, кельтский крест, время, работа и другие темы.</span></span>
+  </a></div>
+      </section><section class="section-group">
+        <header class="collection-cover">
+          <img class="collection-photo" width="1050" height="591" src="/tarot/assets/collection-tradition.webp" loading="lazy" decoding="async" alt="">
+          <div class="collection-caption"><h3>Гадания и тесты</h3><p>Поэзия, символы и повод задуматься.</p></div>
+        </header>
+        <div class="directory-grid"><a class="directory-item" href="/tarot/ru/hafez/">
+    <span class="directory-icon" aria-hidden="true">❀</span>
+    <span><strong>Гадание по Хафизу</strong><span>Стихи Хафиза с кратким толкованием.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/daily/">
+    <span class="directory-icon" aria-hidden="true">☉</span>
+    <span><strong>Карта дня</strong><span>На каждый день своё послание и один вопрос.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/coffee/">
+    <span class="directory-icon" aria-hidden="true">♨</span>
+    <span><strong>Виртуальная чашка кофе</strong><span>Посмотри один из готовых символов и его краткое толкование.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/quran/">
+    <span class="directory-icon" aria-hidden="true">◇</span>
+    <span><strong>Размышление над Кораном</strong><span>Выбери тему и букву, чтобы прочитать аят с переводом.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/colors/">
+    <span class="directory-icon" aria-hidden="true">◈</span>
+    <span><strong>Игра с выбором цветов</strong><span>Расставь восемь цветов по предпочтению в два этапа.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/astrology/">
+    <span class="directory-icon" aria-hidden="true">☆</span>
+    <span><strong>Тема месяца рождения</strong><span>Толкование для каждого месяца иранского солнечного календаря.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/year/">
+    <span class="directory-icon" aria-hidden="true">☼</span>
+    <span><strong>Ежегодная практика</strong><span>Одно постоянное упражнение для каждого месяца рождения.</span></span>
+  </a></div>
+      </section><section class="section-group">
+        <header class="collection-cover">
+          <img class="collection-photo" width="1050" height="591" src="/tarot/assets/collection-guide.webp" loading="lazy" decoding="async" alt="">
+          <div class="collection-caption"><h3>Чтение и настройки</h3><p>Значения карт, руководство и настройки сайта.</p></div>
+        </header>
+        <div class="directory-grid"><a class="directory-item" href="/tarot/ru/sky/">
+    <span class="directory-icon" aria-hidden="true">☾</span>
+    <span><strong>Ночное небо</strong><span>Фаза, восход и заход Луны в выбранном городе.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/guide/">
+    <span class="directory-icon" aria-hidden="true">▤</span>
+    <span><strong>Руководство по таро</strong><span>Как выбирать карты, различать масти и читать символы.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/cards/">
+    <span class="directory-icon" aria-hidden="true">♢</span>
+    <span><strong>Библиотека 78 карт</strong><span>Названия, значения и изображения карт.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/news/">
+    <span class="directory-icon" aria-hidden="true">✧</span>
+    <span><strong>Статьи</strong><span>Тексты о таро, отношениях и значении символов.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/history/">
+    <span class="directory-icon" aria-hidden="true">◷</span>
+    <span><strong>История таро</strong><span>От игральных карт до современных раскладов.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/faq/">
+    <span class="directory-icon" aria-hidden="true">?</span>
+    <span><strong>Частые вопросы</strong><span>Как работает сайт, где хранятся результаты и заметки.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/themes/">
+    <span class="directory-icon" aria-hidden="true">◑</span>
+    <span><strong>Оформление</strong><span>Выбери светлую или тёмную тему для своего устройства.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/app/">
+    <span class="directory-icon" aria-hidden="true">▯</span>
+    <span><strong>Мобильная версия</strong><span>Быстрый доступ с главного экрана телефона.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/account/">
+    <span class="directory-icon" aria-hidden="true">♡</span>
+    <span><strong>Мои расклады</strong><span>Результаты, сохранённые в этом браузере.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/feedback/">
+    <span class="directory-icon" aria-hidden="true">✎</span>
+    <span><strong>Отзывы и заметки</strong><span>Запиши и сохрани свой отзыв на этом устройстве.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/roadmap/">
+    <span class="directory-icon" aria-hidden="true">⌘</span>
+    <span><strong>План развития</strong><span>Что уже готово и как будет развиваться сайт.</span></span>
+  </a><a class="directory-item" href="/tarot/ru/about/">
+    <span class="directory-icon" aria-hidden="true">✦</span>
+    <span><strong>О сайте</strong><span>Зачем создан сайт «Таро любви» и как им пользоваться.</span></span>
+  </a></div>
+      </section>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="about">
+  <div class="shell footer-inner expanded-footer">
+    <div class="footer-brand"><span aria-hidden="true">♡</span> Таро любви</div>
+    <nav aria-label="Ссылки сайта">
+      <a href="/tarot/ru/about/">О нас</a><a href="/tarot/ru/faq/">Вопросы</a><a href="/tarot/ru/app/">Мобильная версия</a><a href="/tarot/ru/roadmap/">План развития</a>
+    </nav>
+    <p>Расклады предназначены для развлечения и размышлений.</p>
+    <p class="footer-credit">© Akhber Jun · <a href="https://akhberjun.com" rel="noopener">akhberjun.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

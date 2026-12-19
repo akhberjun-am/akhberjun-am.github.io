@@ -1,0 +1,27 @@
+{
+  "id": "/tarot/en/",
+  "name": "Love Tarot",
+  "short_name": "Love Tarot",
+  "description": "Love Tarot, tarot spreads, Hafez and traditional readings.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/tarot/en/",
+  "scope": "/tarot/en/",
+  "display": "standalone",
+  "background_color": "#170b1a",
+  "theme_color": "#170b1a",
+  "icons": [
+    {
+      "src": "/tarot/assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/tarot/assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

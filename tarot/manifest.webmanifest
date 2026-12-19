@@ -1,0 +1,27 @@
+{
+  "id": "/tarot/",
+  "name": "فال عشق",
+  "short_name": "فال عشق",
+  "description": "فال عشق و صفحه‌های تاروت، حافظ و فال‌های سنتی به فارسی.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/tarot/",
+  "scope": "/tarot/",
+  "display": "standalone",
+  "background_color": "#170b1a",
+  "theme_color": "#170b1a",
+  "icons": [
+    {
+      "src": "assets/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
