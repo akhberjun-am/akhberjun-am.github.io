@@ -1,0 +1,4 @@
+Sitemap: https://akhberjun.com/sitemap.xml
+
+User-agent: *
+Disallow: /
